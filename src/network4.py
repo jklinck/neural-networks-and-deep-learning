@@ -4,6 +4,8 @@ We made a few alterations and corrections
 
 There were some mistakes using torchmetrics
 We also added batch normalization inside of our CNN class
+We also added a manual_seed for consistency
+We removed the cuda code for setting the device variable as we are working on a mac 
 """
 
 import torch
