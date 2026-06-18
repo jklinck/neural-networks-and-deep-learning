@@ -15,6 +15,8 @@ net.SGD(training_data, 30, 10, 3.0, test_data=test_data)
 #         evaluation_data=test_data,
 #         monitor_evaluation_accuracy=True)
 
+# uses network4.py
+# net = network.Network([784, 30, 10])
 
 if __name__ == "__main__":
     print("Success!!!!!!!!!!!!!!!")
