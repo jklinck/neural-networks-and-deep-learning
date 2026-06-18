@@ -65,8 +65,9 @@ class Network(object):
                 self.update_mini_batch(mini_batch, eta)
             time2 = time.time()
             if test_data:
-                print("Epoch {0}: {1} / {2}, took {3:.2f} seconds".format(
-                    j, self.evaluate(test_data), n_test, time2-time1))
+                correct = self.evaluate(test_data)
+                print("Epoch {0}: {1} / {2} ({3:.2f}%), took {4:.2f} seconds".format(
+                    j, correct, n_test, 100.0 * correct / n_test, time2-time1))
             else:
                 print("Epoch {0} complete in {1:.2f} seconds".format(j, time2-time1))
 

@@ -1,0 +1,18 @@
+[project]
+name = "neural-networks-and-deep-learning"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Joe Klinck",email = "jklinck76@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy (>=2.4.6,<3.0.0)",
+    "scikit-learn (>=1.9.0,<2.0.0)",
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
